@@ -1,6 +1,6 @@
 import React, { useState,useEffect } from 'react'
 import { useParams } from 'react-router-dom';
-import ShimmerDetails from './ShimmerDetails';
+import Spinner from './Spinner';
 import { useDispatch } from 'react-redux';
 import { additem } from '../utils/CartSlice';
 
@@ -31,7 +31,7 @@ const ProductDetails = () => {
   }
 
   if(productDetails===null){
-    return <ShimmerDetails/>
+    return <Spinner/>
   }
   const {title, brand, price, stock, rating,thumbnail, description} = productDetails;
 

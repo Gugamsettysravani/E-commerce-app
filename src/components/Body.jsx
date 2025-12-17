@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from "react";
 import ResCard from "./ResCard";
 // import { prodList } from './constants/ProductList';
-import Shimmer from "./Shimmer";
+import Spinner from "./Spinner";
 import { Link } from "react-router-dom";
 import UseOnlineStatus from '../utils/UseOnlineStatus';
 import UserContext from "../utils/UserContext";
@@ -32,7 +32,7 @@ const Body = () => {
   }
 //  const {logginuser,setUser}=useContext(UserContext);
   return ProductList.length === 0 ? (
-    <Shimmer />
+    <Spinner />
   ) : (
     <>
     <div>
